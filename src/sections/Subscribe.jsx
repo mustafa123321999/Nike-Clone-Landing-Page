@@ -1,0 +1,34 @@
+import React from 'react'
+import { Button } from '../components'
+
+const Subscribe = () => {
+
+  return (
+
+    <section id='contact-us'  className='max-container flex justify-between items-center max-lg:flex-col gap-10 text-shadow-lg'>
+
+      <h3 className='text-4xl leading-[68px] lg:max-w-md font-palanguin font-bold flex flex-col justify-center items-center items-center'> 
+
+        Sign Up For <span className='text-coral-red'>updates</span> & Newsletters
+     
+      </h3>
+
+      <div className="lg:max-w-[40%] w-full flex items-center max-sm:flex-col gap-5 p-2.5 sm:border sm:border-slate-gray rounded-full ">
+
+        <input type='text' placeholder='Subscribe@Nike.Com' className='input font-semibold '/>
+
+        <div className='flex max-sm:justify-en d items-center max-sm:w-full '>
+
+          <Button label="Sign Up" fullWidth/>
+          
+        </div>     
+
+
+     </div>
+
+    </section>
+
+  )
+}
+
+export default Subscribe

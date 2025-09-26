@@ -1,0 +1,14 @@
+🚀 This is a NIKE clone landing page, originally designed by JSM from a Tailwind course. I took it to the next level, making it fully responsive, interactive, and visually polished. Built with HTML, CSS, Tailwind, React JS, and Vite, it’s fast, modern, and easy to maintain.
+
+✨ Features:
+
+Smooth hover effects for buttons and images
+
+Interactive image zoom (click to enlarge and close)
+
+Responsive design for mobile, tablet, and desktop
+
+Clean layout with extra UI details and polish
+
+💡 Why it’s great:
+It’s fully open-source and free, easy to customize, and demonstrates practical modern web development with React + Tailwind. Perfect for learning, inspiration, or personal projects.

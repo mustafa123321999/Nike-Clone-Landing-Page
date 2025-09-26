@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Palanquin:wght@100;200;300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Palanquin:wght@100;200;300;400;500;600;700&display=swap");
+
+* {
+  /* margin: 0; */
+  /* padding: 0; */
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+
+.hidden {
+  display: none;
+}
+
+
+
+/* adding tailwind.conmfig cklasses here starts */
+
+  :root {
+    --slate-gray: #708090;
+    --montserrat: 'Montserrat', sans-serif;
+  }
+
+  /* Font Sizes with Line Heights starts */
+
+    .text-xs { font-size: 12px; line-height: 16px; }
+    .text-sm { font-size: 14px; line-height: 20px; }
+    .text-base { font-size: 16px; line-height: 19.5px; }
+    .text-lg { font-size: 18px; line-height: 21.94px; }
+    .text-xl { font-size: 20px; line-height: 24.38px; }
+    .text-2xl { font-size: 24px; line-height: 29.26px; }
+    .text-3xl { font-size: 28px; line-height: 50px; }
+    .text-4xl { font-size: 48px; line-height: 58px; }
+    .text-8xl { font-size: 96px; line-height: 106px; }
+
+  /* Font Sizes with Line Heights ends */
+
+
+  /* Font Families starts */
+
+    .font-palanquin { font-family: 'Palanquin', sans-serif; }
+    .font-montserrat { font-family: 'Montserrat', sans-serif; }
+
+  /* Font Families ends */
+  
+  /* Colors starts */
+
+    /* Text Colors */
+    .color-primary { color: #ECEEFF; }
+
+    .color-coral-red { color: #FF6452; }
+    .text-coral-red { color: #FF6452; }
+    .border-coral-red {   border-color: #FF6452; }
+
+    .color-slate-gray { color: #6D6D6D; }
+    .text-slate-gray { color: #6D6D6D; }
+    .text-slate-gray-h { color: #474747; }
+
+    .color-pale-blue { color: #F5F6FF; }
+    .color-white-400 { color: rgba(255, 255, 255, 0.8); }
+
+    /* Background Colors */
+
+    .bg-primary { background-color: #ECEEFF; }
+
+    .bg-coral-red { background-color: #FF6452; }
+
+    .bg-slate-gray { background-color: #6D6D6D; }
+
+    .bg-pale-blue { background-color: #F5F6FF; }
+    .bg-white-400 { background-color: rgba(255, 255, 255, 0.8); }
+
+  /* Colors ends */
+
+
+  /* Box Shadow */
+  .shadow-3xl { box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1); }
+
+  /* Background Images */
+  .bg-hero { background-image: url('assets/images/collection-background.svg'); }
+  .bg-card { background-image: url('assets/images/thumbnail-background.svg'); }
+
+  /* Responsive Screen */
+  @media (min-width: 1440px) {
+    .wide\:text-base { font-size: 16px; } /* example usage for wide screens */
+  }
+
+
+  /*  */
+
+
+/* adding tailwind.conmfig cklasses here ends */
+
+
+
+/* man made classes starts */
+
+  .max-container {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  .input {
+    @apply sm:flex-1 max-sm:w-full text-base leading-normal text-[var(--slate-gray)] pl-5 max-sm:p-5 outline-none sm:border-none border max-sm:border-[var(--slate-gray)] max-sm:rounded-full;
+  }
+
+  .padding {
+
+    @apply sm:px-16 px-8 sm:py-24 py-12;
+
+  }
+
+  .padding-x {
+    @apply sm:px-16 px-8;
+  }
+
+  .padding-y {
+    @apply sm:py-24 py-12;
+  }
+
+  .padding-l {
+    @apply sm:pl-16 pl-8;
+  }
+
+  .padding-r {
+    @apply sm:pr-16 pr-8;
+  }
+
+  .padding-t {
+    @apply sm:pt-24 pt-12;
+  }
+
+  .padding-b {
+    @apply sm:pb-24 pb-12;
+  } 
+
+  .info-text {
+    @apply font-[var(--montserrat)] text-[var(--slate-gray)] text-lg leading-7;
+  }
+
+  .dir {
+    @apply transition-all duration-[0.2s];
+  }
+
+/* man made classes ends */
